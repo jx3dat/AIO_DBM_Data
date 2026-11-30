@@ -1,6 +1,6 @@
 AIO_release = true
-min_version = 5.1
-latest = 5.1
+min_version = 5.2
+latest = 5.2
 zip = https://raw.githubusercontent.com/jx3dat/AIO_DBM_Data/main/AIO.zip
 msg = Tạm khoá sửa lỗi và cập nhật
 whitelist_name = Khôn, AnChi, Honey, AnhHoa, YCầm, Money, iAmbOT, VươngKỳ, TieuHau, KoiKoi, TrúcMai, TửBíchDao
