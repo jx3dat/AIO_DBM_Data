@@ -1,10 +1,5 @@
 # Nhật ký cập nhật AIO (bản mới nhất ở trên cùng)
 # Dòng bắt đầu bằng # là ghi chú, không hiện trong game.
 
-[4.8] 28/11/2026
-- Nâng cấp giao diện AIO và DBM, Thống kê nhân vật.
-- Thêm chức năng giám sát BUFF và Skill cho PVE.
-- AIO_Force không tự ăn đỉnh cổ khi có debuff Cổ thời.
-- AIO Macro có thêm thẻ hỗ trợ viết macro với click chọn.
-- Thay đổi màu DPS cho chính xác.
-- Cảnh báo quên chưa trả nhiệm vụ bí cảnh ngày khi ESC thoát game.
+[5.1] 28/11/2026
+- Sửa lỗi buff debuff có thời gian hiện lệch
