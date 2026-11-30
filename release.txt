@@ -1,4 +1,4 @@
-AIO_release = true
+AIO_release = false
 min_version = 5.1
 latest = 5.1
 zip = https://raw.githubusercontent.com/jx3dat/AIO_DBM_Data/main/AIO.zip
