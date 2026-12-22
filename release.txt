@@ -2,6 +2,6 @@ AIO_release = false
 min_version = 5.9
 latest = 5.9
 zip = https://raw.githubusercontent.com/jx3dat/AIO_DBM_Data/main/AIO.zip
-msg = Tôi ác lắm, không cho các bạn ăn B5 đâu kakaka.
+msg = Tôi ác lắm, không cho các bạn ăn B5 đâu kakaka Vương Kỳ ạ
 whitelist_name = Khôn, AnChi, Honey, AnhHoa, YCầm, Money, iAmbOT, VươngKỳ, TieuHau, KoiKoi, TrúcMai, TửBíchDao, LụcTốn, Mặc_Hương, NaXingKu, Sandrone, ShiNaChi, CaptainTeemo, ChâuÁSầu
 whitelist_guild = Cẩm_Y_Vệ, Đông_Xưởng, Khải_Hoàn_Môn
