@@ -1,6 +1,6 @@
 AIO_release = true
-min_version = 5.9
-latest = 5.9
+min_version = 6.0
+latest = 6.0
 zip = https://raw.githubusercontent.com/jx3dat/AIO_DBM_Data/main/AIO.zip
 msg = Tạm Khoá Update
 whitelist_name = Khôn, AnChi, Honey, AnhHoa, YCầm, Money, iAmbOT, VươngKỳ, TieuHau, KoiKoi, TrúcMai, TửBíchDao, LụcTốn, Mặc_Hương, NaXingKu, Sandrone, ShiNaChi, CaptainTeemo, ChâuÁSầu
